@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Task 3 — Advanced Styling & JavaScript</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>Task 3 — Advanced Styling & JavaScript</h1>
+  </header>
+
+  <main>
+    <!-- Responsive Card -->
+    <section class="card">
+      <h2>Responsive Design Demo</h2>
+      <p>Resize your browser or open on mobile to see layout changes with media queries.</p>
+    </section>
+
+    <!-- Image Carousel -->
+    <section class="card">
+      <h2>Image Carousel</h2>
+      <div class="carousel">
+        <img id="carouselImg" src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=800" alt="Carousel Image" />
+        <div class="carousel-controls">
+          <button id="prev">⏮ Prev</button>
+          <button id="next">Next ⏭</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- API Fetch -->
+    <section class="card">
+      <h2>Random Joke (API Fetch)</h2>
+      <p id="joke">Click the button to load a joke...</p>
+      <button id="jokeBtn">😂 Get Joke</button>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2025 Your Name</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
